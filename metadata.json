@@ -1,0 +1,6 @@
+{
+  "name": "Sales Stock & Supply",
+  "description": "Africa-first multi-tenant business operating platform. Sales, Stock, and Supply made simple for African small and medium businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
